@@ -53,11 +53,11 @@ export const TEMPLATES: Template[] = [
   { id: 'cat', name: 'Cat', nameRo: 'Pisica', src: '/templates/cat.jpg', category: 'animals', difficulty: 'easy', order: 1 },
   { id: 'dog', name: 'Dog', nameRo: 'Catel', src: '/templates/dog.jpg', category: 'animals', difficulty: 'easy', order: 2 },
   { id: 'bunny', name: 'Bunny', nameRo: 'Iepuras', src: '/templates/bunny.jpg', category: 'animals', difficulty: 'easy', order: 3 },
-  { id: 'fish', name: 'Fish', nameRo: 'Pestisor', src: '/templates/fish.jpg', category: 'animals', difficulty: 'easy', order: 4 },
+  { id: 'fish', name: 'Fish', nameRo: 'Pestisor', src: '/templates/fish.png', category: 'animals', difficulty: 'easy', order: 4 },
   
   // Animals - Medium
   { id: 'lion', name: 'Lion', nameRo: 'Leu', src: '/templates/lion.jpg', category: 'animals', difficulty: 'medium', order: 5 },
-  { id: 'bird', name: 'Bird', nameRo: 'Pasare', src: '/templates/bird.jpg', category: 'animals', difficulty: 'medium', order: 6 },
+  { id: 'bird', name: 'Bird', nameRo: 'Pasare', src: '/templates/bird.png', category: 'animals', difficulty: 'medium', order: 6 },
   
   // Vehicles - Easy
   { id: 'car', name: 'Car', nameRo: 'Masina', src: '/templates/car.jpg', category: 'vehicles', difficulty: 'easy', order: 7 },
