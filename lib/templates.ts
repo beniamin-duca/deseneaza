@@ -74,6 +74,11 @@ export const TEMPLATES: Template[] = [
   // Fantasy - Medium/Hard
   { id: 'unicorn', name: 'Unicorn', nameRo: 'Unicorn', src: '/templates/unicorn.jpg', category: 'fantasy', difficulty: 'medium', order: 13 },
   { id: 'dinosaur', name: 'Dinosaur', nameRo: 'Dinozaur', src: '/templates/dinosaur.jpg', category: 'fantasy', difficulty: 'hard', order: 14 },
+
+  // Scenes - Hard. PNG, nu JPG: liniile raman curate, iar umplerea cu galeata
+  // isi construieste bariera din pixelii inchisi, pe care JPG-ul i-ar murdari.
+  { id: 'puppy-play', name: 'Puppy Play', nameRo: 'Joaca cu catelul', src: '/templates/puppy-play.png', category: 'animals', difficulty: 'hard', order: 15 },
+  { id: 'dino-friend', name: 'Dino Friend', nameRo: 'Prieten dinozaur', src: '/templates/dino-friend.png', category: 'fantasy', difficulty: 'hard', order: 16 },
 ]
 
 // Stamps for stamp mode
